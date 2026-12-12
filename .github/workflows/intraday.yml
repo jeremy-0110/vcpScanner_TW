@@ -1,0 +1,30 @@
+name: Intraday 13:00 Breakout Alert
+
+on:
+  schedule:
+    # 週一至週五 台灣時間 12:55 (UTC 04:55)，預留 5 分鐘緩衝排程延遲
+    - cron: '55 4 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run intraday 13:00 scanner
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_TO: ${{ secrets.GMAIL_TO }}
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+        run: python intraday_scan.py
