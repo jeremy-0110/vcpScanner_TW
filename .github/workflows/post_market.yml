@@ -3,7 +3,7 @@ name: Post-Market VCP Screener
 on:
   schedule:
     # 週一至週五 台灣時間 16:30 (UTC 08:30)
-    - cron: '30 8 * * 1-5'
+    - cron: '37 8 * * 1-5'
   workflow_dispatch:
 
 permissions:
