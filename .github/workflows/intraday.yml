@@ -2,8 +2,8 @@ name: Intraday 13:00 Breakout Alert
 
 on:
   schedule:
-    # 週一至週五 台灣時間 12:55 (UTC 04:55)，預留 5 分鐘緩衝排程延遲
-    - cron: '55 4 * * 1-5'
+    # 週一至週五 台灣時間 12:45 (UTC 04:45)，預留 15 分鐘緩衝排程延遲
+    - cron: '57 4 * * 1-5'
   workflow_dispatch:
 
 jobs:
