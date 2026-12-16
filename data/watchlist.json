@@ -1,26 +1,16 @@
 {
-  "updated_at": "2026-12-14T17:23:23.687358+08:00",
-  "date": "2026-12-14",
-  "count": 41,
+  "updated_at": "2026-12-16T09:52:01.667013+08:00",
+  "date": "2026-12-16",
+  "count": 38,
   "stocks": [
     {
       "code": "2254",
       "name": "巨鎧精密-創",
       "market": "TWSE",
       "yf": "2254.TW",
-      "last_close": 127.5,
-      "max_30d_close": 127.5,
-      "vol_50ma_lots": 3131.1,
-      "dist_to_30d_high_pct": 0.0
-    },
-    {
-      "code": "2395",
-      "name": "研華",
-      "market": "TWSE",
-      "yf": "2395.TW",
-      "last_close": 676.0,
-      "max_30d_close": 676.0,
-      "vol_50ma_lots": 2537.8,
+      "last_close": 128.0,
+      "max_30d_close": 128.0,
+      "vol_50ma_lots": 3095.1,
       "dist_to_30d_high_pct": 0.0
     },
     {
@@ -28,39 +18,39 @@
       "name": "中華電",
       "market": "TWSE",
       "yf": "2412.TW",
-      "last_close": 169.0,
-      "max_30d_close": 169.0,
-      "vol_50ma_lots": 19280.0,
+      "last_close": 173.5,
+      "max_30d_close": 173.5,
+      "vol_50ma_lots": 19275.5,
       "dist_to_30d_high_pct": 0.0
     },
     {
-      "code": "6782",
-      "name": "視陽",
+      "code": "2471",
+      "name": "資通",
       "market": "TWSE",
-      "yf": "6782.TW",
-      "last_close": 343.0,
-      "max_30d_close": 343.0,
-      "vol_50ma_lots": 670.0,
+      "yf": "2471.TW",
+      "last_close": 96.6,
+      "max_30d_close": 96.6,
+      "vol_50ma_lots": 11296.1,
       "dist_to_30d_high_pct": 0.0
     },
     {
-      "code": "4174",
-      "name": "浩鼎",
-      "market": "TPEX",
-      "yf": "4174.TWO",
-      "last_close": 116.5,
-      "max_30d_close": 116.5,
-      "vol_50ma_lots": 1760.3,
+      "code": "2849",
+      "name": "安泰銀",
+      "market": "TWSE",
+      "yf": "2849.TW",
+      "last_close": 17.25,
+      "max_30d_close": 17.25,
+      "vol_50ma_lots": 317.1,
       "dist_to_30d_high_pct": 0.0
     },
     {
-      "code": "6199",
-      "name": "天品",
-      "market": "TPEX",
-      "yf": "6199.TWO",
-      "last_close": 183.5,
-      "max_30d_close": 183.5,
-      "vol_50ma_lots": 8469.1,
+      "code": "7765",
+      "name": "中華資安",
+      "market": "TWSE",
+      "yf": "7765.TW",
+      "last_close": 479.5,
+      "max_30d_close": 479.5,
+      "vol_50ma_lots": 3679.7,
       "dist_to_30d_high_pct": 0.0
     },
     {
@@ -68,39 +58,9 @@
       "name": "晉泰",
       "market": "TPEX",
       "yf": "6221.TWO",
-      "last_close": 45.55,
-      "max_30d_close": 45.55,
-      "vol_50ma_lots": 6529.3,
-      "dist_to_30d_high_pct": 0.0
-    },
-    {
-      "code": "6245",
-      "name": "立端",
-      "market": "TPEX",
-      "yf": "6245.TWO",
-      "last_close": 122.5,
-      "max_30d_close": 122.5,
-      "vol_50ma_lots": 3330.0,
-      "dist_to_30d_high_pct": 0.0
-    },
-    {
-      "code": "6590",
-      "name": "普鴻",
-      "market": "TPEX",
-      "yf": "6590.TWO",
-      "last_close": 186.0,
-      "max_30d_close": 186.0,
-      "vol_50ma_lots": 483.2,
-      "dist_to_30d_high_pct": 0.0
-    },
-    {
-      "code": "6690",
-      "name": "安碁資訊",
-      "market": "TPEX",
-      "yf": "6690.TWO",
-      "last_close": 327.5,
-      "max_30d_close": 327.5,
-      "vol_50ma_lots": 1159.7,
+      "last_close": 50.2,
+      "max_30d_close": 50.2,
+      "vol_50ma_lots": 6809.1,
       "dist_to_30d_high_pct": 0.0
     },
     {
@@ -108,310 +68,320 @@
       "name": "仁大資訊",
       "market": "TPEX",
       "yf": "7767.TWO",
-      "last_close": 75.4,
-      "max_30d_close": 75.4,
-      "vol_50ma_lots": 1906.0,
+      "last_close": 91.1,
+      "max_30d_close": 91.1,
+      "vol_50ma_lots": 2215.9,
       "dist_to_30d_high_pct": 0.0
     },
     {
-      "code": "8415",
-      "name": "大國鋼",
+      "code": "8272",
+      "name": "全景軟體",
       "market": "TPEX",
-      "yf": "8415.TWO",
-      "last_close": 51.0,
-      "max_30d_close": 51.0,
-      "vol_50ma_lots": 2317.1,
+      "yf": "8272.TWO",
+      "last_close": 144.0,
+      "max_30d_close": 144.0,
+      "vol_50ma_lots": 548.0,
       "dist_to_30d_high_pct": 0.0
     },
     {
-      "code": "6743",
-      "name": "安普新",
-      "market": "TWSE",
-      "yf": "6743.TW",
-      "last_close": 35.45,
-      "max_30d_close": 35.55,
-      "vol_50ma_lots": 867.6,
-      "dist_to_30d_high_pct": -0.28
-    },
-    {
-      "code": "6416",
-      "name": "瑞祺電通",
-      "market": "TWSE",
-      "yf": "6416.TW",
-      "last_close": 133.0,
-      "max_30d_close": 134.0,
-      "vol_50ma_lots": 1293.1,
-      "dist_to_30d_high_pct": -0.75
-    },
-    {
-      "code": "3029",
-      "name": "零壹",
-      "market": "TWSE",
-      "yf": "3029.TW",
-      "last_close": 150.0,
-      "max_30d_close": 152.0,
-      "vol_50ma_lots": 5114.9,
-      "dist_to_30d_high_pct": -1.32
-    },
-    {
-      "code": "7799",
-      "name": "禾榮科",
-      "market": "TWSE",
-      "yf": "7799.TW",
-      "last_close": 505.0,
-      "max_30d_close": 512.0,
-      "vol_50ma_lots": 640.1,
-      "dist_to_30d_high_pct": -1.37
-    },
-    {
-      "code": "3293",
-      "name": "鈊象",
+      "code": "6199",
+      "name": "天品",
       "market": "TPEX",
-      "yf": "3293.TWO",
-      "last_close": 795.0,
-      "max_30d_close": 818.0,
-      "vol_50ma_lots": 1658.7,
-      "dist_to_30d_high_pct": -2.81
-    },
-    {
-      "code": "4961",
-      "name": "天鈺",
-      "market": "TWSE",
-      "yf": "4961.TW",
-      "last_close": 181.0,
-      "max_30d_close": 186.5,
-      "vol_50ma_lots": 1088.0,
-      "dist_to_30d_high_pct": -2.95
-    },
-    {
-      "code": "1216",
-      "name": "統一",
-      "market": "TWSE",
-      "yf": "1216.TW",
-      "last_close": 78.5,
-      "max_30d_close": 81.1,
-      "vol_50ma_lots": 14210.0,
-      "dist_to_30d_high_pct": -3.21
-    },
-    {
-      "code": "2006",
-      "name": "東和鋼鐵",
-      "market": "TWSE",
-      "yf": "2006.TW",
-      "last_close": 87.0,
-      "max_30d_close": 90.1,
-      "vol_50ma_lots": 1561.6,
-      "dist_to_30d_high_pct": -3.44
+      "yf": "6199.TWO",
+      "last_close": 183.0,
+      "max_30d_close": 183.5,
+      "vol_50ma_lots": 8403.7,
+      "dist_to_30d_high_pct": -0.27
     },
     {
       "code": "3045",
       "name": "台灣大",
       "market": "TWSE",
       "yf": "3045.TW",
-      "last_close": 130.0,
-      "max_30d_close": 135.0,
-      "vol_50ma_lots": 10089.7,
-      "dist_to_30d_high_pct": -3.7
+      "last_close": 132.5,
+      "max_30d_close": 133.0,
+      "vol_50ma_lots": 10064.5,
+      "dist_to_30d_high_pct": -0.38
     },
     {
-      "code": "6140",
-      "name": "訊達",
+      "code": "8415",
+      "name": "大國鋼",
       "market": "TPEX",
-      "yf": "6140.TWO",
-      "last_close": 39.7,
-      "max_30d_close": 41.5,
-      "vol_50ma_lots": 6096.5,
-      "dist_to_30d_high_pct": -4.34
+      "yf": "8415.TWO",
+      "last_close": 50.6,
+      "max_30d_close": 51.0,
+      "vol_50ma_lots": 2357.7,
+      "dist_to_30d_high_pct": -0.78
     },
     {
-      "code": "2471",
-      "name": "資通",
+      "code": "6416",
+      "name": "瑞祺電通",
       "market": "TWSE",
-      "yf": "2471.TW",
-      "last_close": 83.6,
-      "max_30d_close": 87.5,
-      "vol_50ma_lots": 10297.7,
-      "dist_to_30d_high_pct": -4.46
+      "yf": "6416.TW",
+      "last_close": 143.5,
+      "max_30d_close": 146.0,
+      "vol_50ma_lots": 1633.1,
+      "dist_to_30d_high_pct": -1.71
     },
     {
-      "code": "6214",
-      "name": "精誠",
+      "code": "1216",
+      "name": "統一",
       "market": "TWSE",
-      "yf": "6214.TW",
-      "last_close": 189.0,
-      "max_30d_close": 202.0,
-      "vol_50ma_lots": 1257.9,
-      "dist_to_30d_high_pct": -6.44
+      "yf": "1216.TW",
+      "last_close": 79.3,
+      "max_30d_close": 80.9,
+      "vol_50ma_lots": 13792.4,
+      "dist_to_30d_high_pct": -1.98
+    },
+    {
+      "code": "6690",
+      "name": "安碁資訊",
+      "market": "TPEX",
+      "yf": "6690.TWO",
+      "last_close": 336.5,
+      "max_30d_close": 345.0,
+      "vol_50ma_lots": 1226.6,
+      "dist_to_30d_high_pct": -2.46
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "market": "TWSE",
+      "yf": "4904.TW",
+      "last_close": 108.0,
+      "max_30d_close": 112.5,
+      "vol_50ma_lots": 7646.1,
+      "dist_to_30d_high_pct": -4.0
+    },
+    {
+      "code": "6811",
+      "name": "宏碁資訊",
+      "market": "TPEX",
+      "yf": "6811.TWO",
+      "last_close": 270.5,
+      "max_30d_close": 284.0,
+      "vol_50ma_lots": 688.3,
+      "dist_to_30d_high_pct": -4.75
+    },
+    {
+      "code": "6782",
+      "name": "視陽",
+      "market": "TWSE",
+      "yf": "6782.TW",
+      "last_close": 324.0,
+      "max_30d_close": 343.0,
+      "vol_50ma_lots": 679.3,
+      "dist_to_30d_high_pct": -5.54
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "market": "TWSE",
+      "yf": "3029.TW",
+      "last_close": 142.5,
+      "max_30d_close": 152.0,
+      "vol_50ma_lots": 5323.5,
+      "dist_to_30d_high_pct": -6.25
+    },
+    {
+      "code": "3564",
+      "name": "其陽",
+      "market": "TPEX",
+      "yf": "3564.TWO",
+      "last_close": 61.8,
+      "max_30d_close": 66.1,
+      "vol_50ma_lots": 2060.2,
+      "dist_to_30d_high_pct": -6.51
     },
     {
       "code": "6957",
       "name": "裕慶-KY",
       "market": "TWSE",
       "yf": "6957.TW",
-      "last_close": 497.5,
+      "last_close": 496.0,
       "max_30d_close": 537.0,
       "vol_50ma_lots": 582.3,
-      "dist_to_30d_high_pct": -7.36
+      "dist_to_30d_high_pct": -7.64
     },
     {
-      "code": "2516",
-      "name": "新建",
-      "market": "TWSE",
-      "yf": "2516.TW",
-      "last_close": 15.7,
-      "max_30d_close": 17.1,
-      "vol_50ma_lots": 556.3,
-      "dist_to_30d_high_pct": -8.19
-    },
-    {
-      "code": "2480",
-      "name": "敦陽科",
-      "market": "TWSE",
-      "yf": "2480.TW",
-      "last_close": 188.0,
-      "max_30d_close": 207.0,
-      "vol_50ma_lots": 863.7,
-      "dist_to_30d_high_pct": -9.18
-    },
-    {
-      "code": "3285",
-      "name": "微端",
+      "code": "6245",
+      "name": "立端",
       "market": "TPEX",
-      "yf": "3285.TWO",
-      "last_close": 59.0,
-      "max_30d_close": 65.5,
-      "vol_50ma_lots": 626.0,
-      "dist_to_30d_high_pct": -9.92
+      "yf": "6245.TWO",
+      "last_close": 114.0,
+      "max_30d_close": 124.0,
+      "vol_50ma_lots": 3404.4,
+      "dist_to_30d_high_pct": -8.06
     },
     {
-      "code": "2618",
-      "name": "長榮航",
+      "code": "6743",
+      "name": "安普新",
       "market": "TWSE",
-      "yf": "2618.TW",
-      "last_close": 44.85,
-      "max_30d_close": 49.95,
-      "vol_50ma_lots": 29868.0,
-      "dist_to_30d_high_pct": -10.21
+      "yf": "6743.TW",
+      "last_close": 32.65,
+      "max_30d_close": 35.55,
+      "vol_50ma_lots": 870.4,
+      "dist_to_30d_high_pct": -8.16
     },
     {
-      "code": "6870",
-      "name": "騰雲",
+      "code": "6140",
+      "name": "訊達",
       "market": "TPEX",
-      "yf": "6870.TWO",
-      "last_close": 590.0,
-      "max_30d_close": 659.0,
-      "vol_50ma_lots": 372.9,
-      "dist_to_30d_high_pct": -10.47
+      "yf": "6140.TWO",
+      "last_close": 37.6,
+      "max_30d_close": 41.5,
+      "vol_50ma_lots": 6503.4,
+      "dist_to_30d_high_pct": -9.4
     },
     {
       "code": "2468",
       "name": "華經",
       "market": "TWSE",
       "yf": "2468.TW",
-      "last_close": 72.3,
+      "last_close": 72.5,
       "max_30d_close": 81.6,
-      "vol_50ma_lots": 31816.4,
-      "dist_to_30d_high_pct": -11.4
+      "vol_50ma_lots": 33571.8,
+      "dist_to_30d_high_pct": -11.15
     },
     {
       "code": "2466",
       "name": "冠西電",
       "market": "TWSE",
       "yf": "2466.TW",
-      "last_close": 383.0,
+      "last_close": 387.0,
       "max_30d_close": 437.0,
-      "vol_50ma_lots": 2903.9,
-      "dist_to_30d_high_pct": -12.36
+      "vol_50ma_lots": 2874.8,
+      "dist_to_30d_high_pct": -11.44
     },
     {
-      "code": "2033",
-      "name": "佳大",
+      "code": "2480",
+      "name": "敦陽科",
       "market": "TWSE",
-      "yf": "2033.TW",
-      "last_close": 70.5,
-      "max_30d_close": 80.5,
-      "vol_50ma_lots": 2932.7,
-      "dist_to_30d_high_pct": -12.42
-    },
-    {
-      "code": "3147",
-      "name": "大綜",
-      "market": "TPEX",
-      "yf": "3147.TWO",
-      "last_close": 308.5,
-      "max_30d_close": 356.0,
-      "vol_50ma_lots": 1558.3,
-      "dist_to_30d_high_pct": -13.34
-    },
-    {
-      "code": "9933",
-      "name": "中鼎",
-      "market": "TWSE",
-      "yf": "9933.TW",
-      "last_close": 53.5,
-      "max_30d_close": 62.5,
-      "vol_50ma_lots": 14016.0,
-      "dist_to_30d_high_pct": -14.4
+      "yf": "2480.TW",
+      "last_close": 182.0,
+      "max_30d_close": 207.0,
+      "vol_50ma_lots": 900.4,
+      "dist_to_30d_high_pct": -12.08
     },
     {
       "code": "8099",
       "name": "大世科",
       "market": "TPEX",
       "yf": "8099.TWO",
-      "last_close": 174.0,
+      "last_close": 181.0,
       "max_30d_close": 206.0,
-      "vol_50ma_lots": 2549.8,
-      "dist_to_30d_high_pct": -15.53
+      "vol_50ma_lots": 2661.2,
+      "dist_to_30d_high_pct": -12.14
+    },
+    {
+      "code": "3147",
+      "name": "大綜",
+      "market": "TPEX",
+      "yf": "3147.TWO",
+      "last_close": 312.5,
+      "max_30d_close": 356.0,
+      "vol_50ma_lots": 1575.8,
+      "dist_to_30d_high_pct": -12.22
+    },
+    {
+      "code": "2033",
+      "name": "佳大",
+      "market": "TWSE",
+      "yf": "2033.TW",
+      "last_close": 70.4,
+      "max_30d_close": 80.5,
+      "vol_50ma_lots": 2766.9,
+      "dist_to_30d_high_pct": -12.55
+    },
+    {
+      "code": "6590",
+      "name": "普鴻",
+      "market": "TPEX",
+      "yf": "6590.TWO",
+      "last_close": 160.0,
+      "max_30d_close": 186.0,
+      "vol_50ma_lots": 504.7,
+      "dist_to_30d_high_pct": -13.98
+    },
+    {
+      "code": "6870",
+      "name": "騰雲",
+      "market": "TPEX",
+      "yf": "6870.TWO",
+      "last_close": 548.0,
+      "max_30d_close": 659.0,
+      "vol_50ma_lots": 381.2,
+      "dist_to_30d_high_pct": -16.84
+    },
+    {
+      "code": "9933",
+      "name": "中鼎",
+      "market": "TWSE",
+      "yf": "9933.TW",
+      "last_close": 50.7,
+      "max_30d_close": 62.5,
+      "vol_50ma_lots": 13374.2,
+      "dist_to_30d_high_pct": -18.88
+    },
+    {
+      "code": "4174",
+      "name": "浩鼎",
+      "market": "TPEX",
+      "yf": "4174.TWO",
+      "last_close": 94.5,
+      "max_30d_close": 116.5,
+      "vol_50ma_lots": 1642.6,
+      "dist_to_30d_high_pct": -18.88
     },
     {
       "code": "6925",
       "name": "意藍",
       "market": "TPEX",
       "yf": "6925.TWO",
-      "last_close": 106.0,
+      "last_close": 114.5,
       "max_30d_close": 142.0,
-      "vol_50ma_lots": 4243.1,
-      "dist_to_30d_high_pct": -25.35
-    },
-    {
-      "code": "1416",
-      "name": "廣豐",
-      "market": "TWSE",
-      "yf": "1416.TW",
-      "last_close": 14.9,
-      "max_30d_close": 20.15,
-      "vol_50ma_lots": 7673.4,
-      "dist_to_30d_high_pct": -26.05
-    },
-    {
-      "code": "6148",
-      "name": "驊宏資",
-      "market": "TPEX",
-      "yf": "6148.TWO",
-      "last_close": 46.2,
-      "max_30d_close": 63.9,
-      "vol_50ma_lots": 15123.9,
-      "dist_to_30d_high_pct": -27.7
+      "vol_50ma_lots": 4388.6,
+      "dist_to_30d_high_pct": -19.37
     },
     {
       "code": "6697",
       "name": "東捷資訊",
       "market": "TPEX",
       "yf": "6697.TWO",
-      "last_close": 58.1,
+      "last_close": 66.2,
       "max_30d_close": 88.6,
-      "vol_50ma_lots": 2068.2,
-      "dist_to_30d_high_pct": -34.42
+      "vol_50ma_lots": 2462.9,
+      "dist_to_30d_high_pct": -25.28
+    },
+    {
+      "code": "3285",
+      "name": "微端",
+      "market": "TPEX",
+      "yf": "3285.TWO",
+      "last_close": 48.75,
+      "max_30d_close": 65.5,
+      "vol_50ma_lots": 674.0,
+      "dist_to_30d_high_pct": -25.57
+    },
+    {
+      "code": "6148",
+      "name": "驊宏資",
+      "market": "TPEX",
+      "yf": "6148.TWO",
+      "last_close": 45.95,
+      "max_30d_close": 63.9,
+      "vol_50ma_lots": 15667.4,
+      "dist_to_30d_high_pct": -28.09
     },
     {
       "code": "6751",
       "name": "智聯服務",
       "market": "TPEX",
       "yf": "6751.TWO",
-      "last_close": 69.8,
+      "last_close": 71.4,
       "max_30d_close": 113.0,
-      "vol_50ma_lots": 766.5,
-      "dist_to_30d_high_pct": -38.23
+      "vol_50ma_lots": 836.4,
+      "dist_to_30d_high_pct": -36.81
     }
   ]
 }
