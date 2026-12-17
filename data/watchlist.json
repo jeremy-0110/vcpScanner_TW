@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T14:02:15.631440+08:00",
+  "updated_at": "2026-12-17T23:21:25.125110+08:00",
   "date": "2026-12-17",
-  "count": 45,
+  "count": 44,
   "stocks": [
     {
       "code": "2254",
@@ -392,16 +392,6 @@
       "max_30d_close": 65.5,
       "vol_50ma_lots": 708.9,
       "dist_to_30d_high_pct": -17.86
-    },
-    {
-      "code": "6870",
-      "name": "騰雲",
-      "market": "TPEX",
-      "yf": "6870.TWO",
-      "last_close": 132.75,
-      "max_30d_close": 164.75,
-      "vol_50ma_lots": 1562.5,
-      "dist_to_30d_high_pct": -19.42
     },
     {
       "code": "6697",
